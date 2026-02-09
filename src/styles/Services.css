@@ -1,0 +1,341 @@
+/* ================= SERVICES HERO WITH IMAGE ================= */
+
+.services-hero {
+  position: relative;
+  width: 100%;
+  min-height: 520px; /* increased size */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: url("/services-bg.jpg") center/cover no-repeat;
+  overflow: hidden;
+}
+.services-section {
+  padding: 120px 20px; /* increased */
+  background: linear-gradient(180deg, #f8fafc, #eef2ff);
+  margin-top: -80px; /* overlap effect */
+  position: relative;
+  z-index: 2;
+  border-top-left-radius: 60px;
+  border-top-right-radius: 60px;
+}
+
+
+/* Dark overlay for readability */
+.services-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 6, 23, 0.65),
+    rgba(2, 6, 23, 0.85)
+  );
+  backdrop-filter: blur(4px);
+}
+
+/* Content */
+.services-hero-content {
+  position: relative;
+  max-width: 900px;
+  padding: 0 20px;
+  color: #fff;
+  z-index: 1;
+}
+
+.services-hero-content h1 {
+  font-size: 52px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.services-hero-content p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #e5e7eb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .services-hero {
+    min-height: 420px;
+  }
+
+  .services-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .services-hero-content p {
+    font-size: 16px;
+  }
+}
+
+
+/* Grid */
+.services-grid {
+  max-width: 1280px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+/* Card */
+.service-card {
+  position: relative;
+  background: #ffffff;
+  padding: 45px 32px;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  transition: all 0.35s ease;
+  cursor: pointer;
+}
+
+/* Hover Effect */
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 20px 45px rgba(123, 47, 247, 0.25);
+}
+
+/* Icon */
+.icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #131a2a, #9f5cff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  color: #fff;
+  margin-bottom: 22px;
+  box-shadow: 0 10px 25px rgba(123, 47, 247, 0.35);
+}
+
+/* Headings */
+.service-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.service-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 18px 0 12px;
+  color: #334155;
+}
+
+/* Description */
+.service-card p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #64748b;
+}
+
+/* List */
+.service-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.service-list li {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  margin-bottom: 10px;
+  color: #334155;
+}
+
+.service-list li::before {
+  content: "✔";
+  color: #22c55e;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+/* ================= PROCESS SECTION ================= */
+
+.process-section {
+  padding: 100px 20px;
+  background: linear-gradient(180deg, #f8fafc, #eef2ff);
+}
+
+.process-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.process-header h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #000;
+}
+
+.process-header p {
+  font-size: 16px;
+  color: #000;
+}
+
+/* Grid */
+.process-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* Card */
+.process-card {
+  position: relative;
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 22px;
+  text-align: center;
+  transition: all 0.35s ease;
+  border: #000;
+}
+
+.process-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 40px rgba(123, 47, 247, 0.3);
+}
+
+/* Icon */
+.process-icon {
+  width: 60px;
+  height: 60px;
+  margin: auto;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #131a2a, #9f5cff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #fff;
+  margin-bottom: 18px;
+}
+
+/* Text */
+.process-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.process-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #000;
+}
+
+/* Step Badge */
+.process-step {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  font-size: 12px;
+  background: rgba(255,255,255,0.1);
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+/* ===============================
+  SERVICES - TECHNOLOGIES SECTION
+================================ */
+
+.services-tech {
+    padding: 80px 20px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+/* Header */
+.services-tech-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.services-tech-header h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.services-tech-header p {
+    font-size: 16px;
+    color: #6b7280;
+    margin-top: 10px;
+}
+
+/* Slider Wrapper */
+.services-tech-slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Floating animation (RIGHT → LEFT) */
+.services-tech-track {
+    display: flex;
+    gap: 70px;
+    width: max-content;
+    animation: servicesMoveLeft 10s linear infinite;
+}
+
+/* SAME floating logic as Home.jsx */
+@keyframes servicesMoveLeft {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Individual Card */
+.services-tech-card {
+    min-width: 140px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.3s ease;
+}
+
+.services-tech-card img {
+    height: 55px;
+    object-fit: contain;
+}
+
+.services-tech-card span {
+    font-size: 15px;
+    font-weight: 500;
+    color: #374151;
+}
+
+
+/* ===============================
+    RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+    .services-tech-header h2 {
+        font-size: 32px;
+    }
+
+    .services-tech-track {
+        gap: 40px;
+        animation-duration: 8s;
+    }
+
+    .services-tech-card img {
+        height: 45px;
+    }
+}

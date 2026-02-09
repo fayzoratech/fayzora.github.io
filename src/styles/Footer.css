@@ -1,0 +1,143 @@
+/* Footer Main */
+.footer {
+    background: linear-gradient(180deg, #e5e7eb 0%, #dbeafe 100%);
+    color: #334155;
+    padding-top: 60px;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Layout */
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+
+    /* ✅ alignment fix */
+    align-items: flex-start;
+}
+
+/* Footer Box Alignment */
+.footer-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Section Titles */
+.footer-box h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+    font-size: 18px;
+
+    /* ✅ consistent heading alignment */
+    margin-top: 0;
+    line-height: 1.4;
+}
+
+/* Company Name */
+.footer-logo {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    background: linear-gradient(90deg, #2563eb, #38bdf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Text */
+.footer-box p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #475569;
+
+    /* ✅ alignment fixes */
+    text-align: left;
+    max-width: 280px;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+/* Links */
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-box ul li a {
+    color: #475569;
+    text-decoration: none;
+    transition: color 0.6s ease;
+}
+
+.footer-box ul li a:hover {
+    color: #2563eb; /* or any highlight color you prefer */
+}
+
+
+.footer-box ul li {
+    margin-bottom: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #475569;
+    transition: 0.3s ease;
+}
+
+.footer-box ul li:hover {
+    color: #2563eb;
+    transform: translateX(5px);
+}
+
+/* Social Icons */
+.social-icons {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+
+    /* ✅ left aligned like image */
+    justify-content: flex-start;
+}
+
+.social-icons a {
+    width: 42px;
+    height: 42px;
+    background: rgba(37, 99, 235, 0.14);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #2563eb;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    background: #2563eb;
+    color: #ffffff;
+    transform: translateY(-4px);
+    box-shadow: 0 0 15px rgba(37, 99, 235, 0.55);
+}
+
+/* Contact Icons */
+.footer-box p svg {
+    margin-right: 8px;
+    color: #38bdf8;
+
+    /* ✅ icon vertical alignment */
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    border-top: 1px solid rgba(15, 23, 42, 0.12);
+    text-align: center;
+    padding: 16px;
+    font-size: 13px;
+    color: #64748b;
+    background: #dbeafe;
+}
